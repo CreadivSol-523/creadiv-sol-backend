@@ -41,6 +41,7 @@ app.use(
 );
 
 app.use("/api", PortfolioRoutes);
+
 app.use("/api", BlogRoutes);
 
 // === Global Middlewares ===
